@@ -1,0 +1,18 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: 'class',
+  content: [
+    "./src/**/*.{js,jsx,ts,tsx}",
+  ],
+  theme: {
+    extend: {
+      scrollBehavior: ['responsive'],
+      fontFamily: {
+        orbitron: ['"Orbitron"', 'sans-serif'],
+        rajdhani: ['"Rajdhani"', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+}
+
